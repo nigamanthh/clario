@@ -1,0 +1,19 @@
+{
+  "name": "snuc-iitkgp",
+  "private": true,
+  "scripts": {
+    "dev": "cd my-jee-website && npm run dev",
+    "build": "cd my-jee-website && npm run build",
+    "lint": "cd my-jee-website && npm run lint",
+    "preview": "cd my-jee-website && npm run preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.562.0",
+    "react-router-dom": "^7.11.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.23",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.18"
+  }
+}
